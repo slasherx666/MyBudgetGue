@@ -81,9 +81,10 @@ Desain tata letak (*layout & placement*) mengikuti standar web mobile dengan pal
 ```text
 MyBudgetGue/
 │
-├── .gitignore                  # Wajib: Mengabaikan cache OS, log, dan file sensitif
-├── .editorconfig               # Wajib: Standarisasi format indentasi (2 spasi, UTF-8)
-├── README.md                   # Wajib: Dokumentasi dan panduan teknis repositori
+├── .gitignore                  # Mengabaikan cache OS, log, dan file sensitif
+├── .editorconfig               # Standarisasi format indentasi (2 spasi, UTF-8)
+├── README.md                   # Dokumentasi dan panduan teknis repositori
+├── database.sql                # Skema tabel & struktur basis data aplikasi
 ├── index.html                  # Entry point (auto redirect ke dashboard.html)
 │
 ├── dashboard.html              # Halaman Dashboard Utama Mobile
@@ -94,6 +95,8 @@ MyBudgetGue/
 ├── pengaturan.html             # Halaman Pengaturan Batas & Target Tabungan
 ├── auth.html                   # Halaman Masuk & Registrasi Akun
 │
+├── api/                        # Direktori endpoint / integrasi API proyek
+│
 ├── assets/                     # Berkas statis frontend
 │   ├── css/
 │   │   └── style.css           # Styling kustom Sunglow & White palette, animasi flame & pulse
@@ -102,12 +105,8 @@ MyBudgetGue/
 │   └── img/
 │       └── logo.svg            # Logo vektor resolusi tinggi
 │
-├── data/                       # Berkas seed data pengujian
-│   └── seed-transactions.json  # Data sampel transaksi awal JSON
-│
-└── docs/                       # Folder dokumentasi komprehensif
-    └── laporan_MBG.md          # Dokumen Master Laporan Akademik & Arsitektur Tunggal
-```
+└── data/                       # Berkas seed data pengujian
+    └── seed-transactions.json  # Data sampel transaksi awal
 
 ---
 
