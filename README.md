@@ -62,14 +62,11 @@ Aplikasi web mobile modern berbasis **HTML5 Semantic**, **Tailwind CSS (via CDN)
 * **Basis Data & Penyimpanan:** Skema relasional pada [`database.sql`](database.sql) serta dukungan *state* / penyimpanan sesi & data awal (`data/seed-transactions.json`).
 
 ## 🚀 Cara Menjalankan Proyek
-1. Clone atau salin folder repositori ke direktori server lokal (misalnya htdocs pada XAMPP atau www pada Laragon).
-
-2. Buat basis data baru lalu impor skema dari database.sql.
-
-3. Sesuaikan kredensial koneksi basis data pada api/config.php.
-
-4. Jalankan server lokal (Apache/PHP) dan buka aplikasi melalui peramban (disarankan Google Chrome untuk fitur Web Speech API berbahasa Indonesia id-ID).
-
+1. Salin folder repositori ke direktori server lokal, seperti htdocs pada XAMPP atau www pada Laragon.
+2. Buat database baru, lalu impor file database.sql.
+3. Atur kredensial koneksi database pada file api/config.php agar sesuai.
+4. Jalankan server lokal (Apache/PHP), kemudian buka aplikasi melalui browser. Disarankan menggunakan Google Chrome agar fitur Web Speech API berbahasa Indonesia (id-ID) dapat berjalan optimal.
+   
 ## 👥 Tim Pengembang (Kelompok 6 — D3 Sistem Informasi, UPN "Veteran" Jakarta)
 
 Indah Aura Nathania , Nafizza Azzahra , Muhamad Rasya Alfajri , Feisha Azalia
