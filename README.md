@@ -69,7 +69,7 @@ Aplikasi web mobile modern berbasis **HTML5 Semantic**, **Tailwind CSS (via CDN)
    
 ## 👥 Tim Pengembang (Kelompok 6 — D3 Sistem Informasi, UPN "Veteran" Jakarta)
 
-Indah Aura Nathania , Nafizza Azzahra , Muhamad Rasya Alfajri , Feisha Azalia
+Indah Aura Nathania, Nafizza Azzahra, Muhamad Rasya Alfajri, Feisha Azalia
 
 ---
 
